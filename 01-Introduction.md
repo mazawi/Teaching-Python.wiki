@@ -98,6 +98,7 @@ Press windows Key + R to rum the command mode:
 Figure ‎1 3 running command prompt
 
 Write cmd and press enter
+
 <img width="337" alt="image" src="https://github.com/mazawi/Teaching-Python/assets/45329653/80dae054-0fd9-43dc-8c93-9a037ebfde03">
  
 Figure ‎1 4 Command Prompt 
